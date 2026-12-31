@@ -64,4 +64,4 @@
 
 
 <br />
-<p align="center">Copyright © 2026 Dragkob. All Rights Reserved.</p>
+<p align="center">Copyright © 2027 Dragkob. All Rights Reserved.</p>
